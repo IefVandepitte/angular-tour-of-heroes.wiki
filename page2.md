@@ -1,1 +1,1 @@
-test[home](/home)
+test[home](https://github.com/IefVandepitte/angular-tour-of-heroes/wiki)
